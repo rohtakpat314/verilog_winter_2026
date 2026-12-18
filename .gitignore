@@ -1,0 +1,6 @@
+# Icarus Verilog / simulation outputs
+*.vvp
+a.out
+*.vcd
+*.fst
+*.log
