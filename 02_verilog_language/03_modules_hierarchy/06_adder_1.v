@@ -1,6 +1,6 @@
 // HDLBits: Adder 1
-// Section: 02_verilog_language/03_modules_hierarchy
-// Author: Rohtak Patwardhan 
+// Section: 02_verilog_language/03_modules_hierarchys
+// Author: Rohtak Patwardhan
 
 module top_module(
     input [31:0] a,
@@ -14,3 +14,4 @@ module top_module(
     add16 a2(a[31:16], b[31:16], cout, sum[31:16], cout2);
 
 endmodule
+
