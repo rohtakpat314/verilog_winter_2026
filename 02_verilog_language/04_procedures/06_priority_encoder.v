@@ -1,6 +1,6 @@
 // HDLBits: Priority encoder
 // Section: 02_verilog_language/04_procedures
-// Author: Rohtak Patwardhan
+// Author: Rohtak Patwardhan 
 
 module top_module (
     input [3:0] in,
@@ -8,22 +8,11 @@ module top_module (
 );
 
     always @(*) begin 
-        case(in) 
-            4'???1: pos = 0;
-            4'b1110: pos = 1;
-            4'b1101: pos = 0;
-            4'b1100: pos = 2;
-            4'b1011: pos = 0;
-            4'b1010: pos = 1;
-            4'b1001: pos = 0;
+        casez(in)
+            4'b???1: pos = 0;
+            4'b??10: pos = 1; 
+            4'b?100: pos = 2; 
             4'b1000: pos = 3;
-            4'b0111: pos = 0;
-            4'b0110: pos = 1;
-            4'b0101: pos = 0;
-            4'b0100: pos = 2;
-            4'b0011: pos = 0;
-            4'b0010: pos = 1;
-            4'b0001: pos = 0;
             default: pos = 0;
         endcase
     end
