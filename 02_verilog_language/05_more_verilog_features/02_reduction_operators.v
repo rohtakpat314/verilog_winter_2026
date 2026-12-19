@@ -7,6 +7,12 @@ module top_module(
     output parity 
 );
 
-    assign parity = ^in; 
-    
+    assign parity = ^in; // whatever # of 1's produce a 0 --> parity 
+
+// even parity: if there are an even amnt of 1s, parity bit = 0 --> else, parity = 1 (odd # of 1's)
+// method: XOR gate 
+
+// odd parity: if there are an odd amnt of 1s, parity bit = 0  --> else, parity = 1 (even # of 1's)
+// method: XNOR gate
+
 endmodule 
