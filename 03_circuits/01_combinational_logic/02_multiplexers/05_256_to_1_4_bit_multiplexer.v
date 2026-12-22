@@ -8,6 +8,6 @@ module top_module(
     output [3:0] out 
 );
 
-    assign out = in[sel*4 +: 4];
+    assign out = in[sel*4 +: 4]; // indexed part-select
 
 endmodule
