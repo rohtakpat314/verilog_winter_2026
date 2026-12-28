@@ -4,3 +4,6 @@ a.out
 *.vcd
 *.fst
 *.log
+
+# Local Claude Code config
+.claude/
