@@ -1,4 +1,4 @@
-# verilog_winter_2026
+# Verilog Winter 2026 - HDL Bits Solutions
 
 Learning digital logic the hard way: all 177 [HDLBits](https://hdlbits.01xz.net/)
 problems over winter 2026. I post the interesting ones as
