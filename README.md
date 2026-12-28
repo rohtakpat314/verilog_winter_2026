@@ -1,46 +1,27 @@
 # verilog_winter_2026
 
-My solutions to the [HDLBits](https://hdlbits.01xz.net/) Verilog problem set, worked through over winter 2026.
+Learning digital logic the hard way: all 177 [HDLBits](https://hdlbits.01xz.net/)
+problems over winter 2026. I post the interesting ones as
+[@chinchilla.fpga](https://www.tiktok.com/@chinchilla.fpga).
 
-## Layout
+**74 / 177 solved**
 
-Folders follow the HDLBits problem sets in order:
+### Start here
 
-```
-01_getting_started/
-02_verilog_language/
-    01_basics/  02_vectors/  03_modules_hierarchy/
-    04_procedures/  05_more_verilog_features/
-03_circuits/
-    01_combinational_logic/   (gates, muxes, arithmetic, K-maps)
-    02_sequential_logic/      (flip-flops, counters, shift registers, FSMs)
-    03_building_larger_circuits/
-04_verification_reading_simulations/
-05_verification_writing_testbenches/
-```
+- [`mealy_010_detector.v`](mealy_010_detector.v) — 3-state Mealy FSM that detects `010`,
+  with a [self-checking testbench](tb_top_module.v)
+- [K-map → circuit](03_circuits/01_combinational_logic/04_karnaugh_map_to_circuit/) — simplify by hand, then in Verilog
 
-Each problem is one `.v` file, numbered in HDLBits order. Every file starts with a header:
+### Everything else
 
-```verilog
-// HDLBits: <problem name>
-// Section: <folder path>
-// Author: Rohtak Patwardhan
-```
+Folders follow HDLBits' sections, one `.v` per problem, numbered as on the site.
+Header-only files I haven't gotten to yet.
 
-Files that contain only the header are problems I haven't solved yet.
+### Running locally
 
-## Running a solution
-
-Paste the module into the problem's page on HDLBits, which simulates it and checks it against the reference. For local simulation you can use [Icarus Verilog](https://steveicarus.github.io/iverilog/):
+Solutions are checked by pasting them into the problem page on HDLBits. To
+simulate here instead, use [Icarus Verilog](https://steveicarus.github.io/iverilog/):
 
 ```sh
 iverilog -o sim <file>.v <testbench>.v && vvp sim
 ```
-
-## Progress
-
-- [x] Getting Started
-- [ ] Verilog Language (40/41 files have code)
-- [ ] Circuits
-- [ ] Verification: Reading Simulations
-- [ ] Verification: Writing Testbenches

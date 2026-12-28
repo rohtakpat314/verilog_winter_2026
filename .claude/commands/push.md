@@ -7,8 +7,8 @@ allowed-tools: Bash(git status:*), Bash(git diff:*), Bash(git add:*), Bash(git c
 Commit and push my HDLBits work in this repo. Extra input from me (may be empty): $ARGUMENTS
 
 Rules:
-1. Author every commit as **Rohtak Patwardhan <rspatwardha2@wisc.edu>**. Always pass
-   `--author="Rohtak Patwardhan <rspatwardha2@wisc.edu>"` to `git commit`.
+1. Author every commit as **Rohtak Patwardhan <219572347+rohtakpat314@users.noreply.github.com>**. Always pass
+   `--author="Rohtak Patwardhan <219572347+rohtakpat314@users.noreply.github.com>"` to `git commit`.
 2. Do NOT add any `Co-Authored-By` trailer or "Generated with" line. I am the only contributor.
 3. Run `git status --porcelain` to find changes. If I named a file in the input above, commit only that file.
    Otherwise stage all changed or new files (respecting .gitignore). Never stage secrets or `.claude/settings.local.json`.
