@@ -6,16 +6,16 @@ problems over winter 2026. I post the interesting ones as
 
 **74 / 177 solved**
 
-### Start here
-
-- [`mealy_010_detector.v`](mealy_010_detector.v) — 3-state Mealy FSM that detects `010`,
-  with a [self-checking testbench](tb_top_module.v)
-- [K-map → circuit](03_circuits/01_combinational_logic/04_karnaugh_map_to_circuit/) — simplify by hand, then in Verilog
-
-### Everything else
+### The problem set
 
 Folders follow HDLBits' sections, one `.v` per problem, numbered as on the site.
 Header-only files I haven't gotten to yet.
+
+### Beyond the problem set
+
+- [`mealy_010_detector.v`](mealy_010_detector.v) — 3-state Mealy FSM that detects
+  `010`, written from scratch rather than from a prompt, with a
+  [self-checking testbench](tb_top_module.v)
 
 ### Running locally
 
