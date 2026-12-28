@@ -15,6 +15,6 @@ module top_module(
     assign int4 = a & c & d;
     assign int5 = a & ~b & ~c; 
 
-    assign out = int1 | int2 | int3 | int4 | int5; 
+    assign out = int1 | int2 | int3 | int4 | int5; // note: can combine term 2 and 5 to produce ~b & ~c and i noticed this post-submission
 
 endmodule
