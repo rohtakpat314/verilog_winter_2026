@@ -7,6 +7,6 @@ module top_module(
     output out
 ); 
 
-    assign out = a | (~b & c);
+    assign out = a | (~b & c); // since it has "d" on map just assign d the value it has on the k-map and it makes SOP super easy
 
 endmodule
