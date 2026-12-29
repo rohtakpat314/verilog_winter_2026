@@ -1,6 +1,6 @@
 // HDLBits: Vectors
 // Section: 02_verilog_language/02_vectors
-// Author; Rohtak Patwardhan 
+// Author: Rohtak Patwardhan 
 
 `default_nettype none 
 
