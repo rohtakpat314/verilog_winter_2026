@@ -18,6 +18,10 @@ module top_module(
     assign int7 = ~a & ~b & c & ~d; 
     assign int8 = a & b & c & ~d; 
 
-    assign out = int1 | int2 | int3 | int4 | int5 | int6 | int7 | int8; 
+    assign out = int1 | int2 | int3 | int4 | int5 | int6 | int7 | int8; // didn't simplify lol 
 
 endmodule
+
+
+// could've done assign out = a ^ b ^ c ^ d; (checkerboard trick)
+
