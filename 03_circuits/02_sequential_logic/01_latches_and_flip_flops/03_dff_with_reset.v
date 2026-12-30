@@ -1,3 +1,19 @@
 // HDLBits: DFF with reset
 // Section: 03_circuits/02_sequential_logic/01_latches_and_flip_flops
+// Author: Rohtak Patwardhan 
 
+module top_module (
+    input clk,
+    input reset,            // Synchronous reset
+    input [7:0] d,
+    output reg [7:0] q
+);
+
+    always @(posedge clk) begin 
+
+        if (reset) q <= 8'b0; 
+        else q <= d; 
+    
+
+    end 
+endmodule
