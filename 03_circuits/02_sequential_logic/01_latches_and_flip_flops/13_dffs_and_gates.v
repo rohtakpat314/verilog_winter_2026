@@ -10,7 +10,7 @@ module top_module (
 
     reg Q1, Q2, Q3;
 
-    initial begin 
+    initial begin // need to use initial begin to set initial values 
         Q1 = 1'b0; 
         Q2 = 1'b0; 
         Q3 = 1'b0; 
