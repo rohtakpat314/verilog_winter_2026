@@ -2,7 +2,7 @@
 // Section: 03_circuits/02_sequential_logic/01_latches_and_flip_flops
 // Author: Rohtak Patwardhan 
 
-module dff8ar (
+module top_module (
     input            clk,
     input            areset, // active-high asynchronous reset
     input      [7:0] d,
