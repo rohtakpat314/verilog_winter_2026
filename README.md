@@ -4,12 +4,20 @@ Learning digital logic the hard way: all 177 [HDLBits](https://hdlbits.01xz.net/
 problems over winter 2026. I post the interesting ones as
 [@chinchilla.fpga](https://www.tiktok.com/@chinchilla.fpga).
 
-**74 / 177 solved**
+**84 / 177 solved**
 
 ### The problem set
 
 Folders follow HDLBits' sections, one `.v` per problem, numbered as on the site.
 Header-only files I haven't gotten to yet.
+
+| Section | Solved |
+| --- | --- |
+| Getting started | 1 / 1 |
+| Verilog language | 41 / 41 |
+| Circuits | 42 / 115 |
+| Verification: reading simulations | 0 / 15 |
+| Verification: writing testbenches | 0 / 5 |
 
 ### Beyond the problem set
 
