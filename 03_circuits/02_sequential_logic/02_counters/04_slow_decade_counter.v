@@ -8,10 +8,14 @@ module top_module(
 );
 
     always @(posedge clk) begin 
-        if (slowena && q < 4'b1001) q <= q + 1; 
-            else q <= q; 
-        if (q == 4'b1001 && slowena) q <= 4'b0;
-        if (reset) q <= 4'b0;
+        if (reset) begin
+            q <= 4'b0;
+        end else if (slowena) begin
+                if (q == 4'd9) 
+                    q <= 4'b0;
+                else 
+                    q <= q + 1; 
+        end
     end 
 
 endmodule
