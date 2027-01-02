@@ -4,7 +4,7 @@ Learning digital logic the hard way: all 177 [HDLBits](https://hdlbits.01xz.net/
 problems over winter 2026. I post the interesting ones as
 [@chinchilla.fpga](https://www.tiktok.com/@chinchilla.fpga).
 
-**97 / 177 solved**
+**102 / 177 solved**
 
 ### The problem set
 
@@ -15,7 +15,7 @@ Header-only files I haven't gotten to yet.
 | --- | --- |
 | Getting started | 1 / 1 |
 | Verilog language | 41 / 41 |
-| Circuits | 55 / 115 |
+| Circuits | 60 / 115 |
 | Verification: reading simulations | 0 / 15 |
 | Verification: writing testbenches | 0 / 5 |
 
